@@ -1,7 +1,7 @@
-> Neste primeiro momento, vamos utilizar esta seção Wiki para planejamento.
+> Neste primeiro momento, vamos utilizar esta seção Wiki para planejamento.\
 > Podemos fazer aqui o que foi acordado na reunião terça.
 
-# Definir o tipo de dado de cada atributo na classe.\
+# Definir o tipo de dado de cada atributo na classe.
 _**Regra:**_ Colocar na mesma ordem em que estão no banco de dados\
 _**Observação**_: Classes ficam no singular
 
@@ -19,4 +19,4 @@ _**Observação**_: Classes ficam no singular
 2. **Aluno**\
     int matricula;\
     QDate ano;\
-    int curso;\
+    int curso;
