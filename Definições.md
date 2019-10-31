@@ -19,4 +19,14 @@ _**Observação**_: Classes ficam no singular
 2. **Aluno**\
     int matricula;\
     QDate ano;\
-    int curso;
+    int curso;\
+
+3. **Matricula**\
+    (ID presente apenas no BD)\
+    int CodDisciplina;\
+    int CodAluno;//Matricula do aluno no curso\
+    float nota1;\
+    float nota2;\
+    float media;\
+    int ano;\
+    int semestre;
