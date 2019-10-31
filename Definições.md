@@ -14,12 +14,12 @@ _**Observação**_: Classes ficam no singular
     int cidade;\
     int estado;\
     QString telefone;\
-    QString email;\
+    QString email;
 
 2. **Aluno**\
     int matricula;\
     QDate ano;\
-    int curso;\
+    int curso;
 
 3. **Matricula**\
     (ID presente apenas no BD)\
