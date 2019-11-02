@@ -29,7 +29,7 @@ _**Observação**_: Classes ficam no singular
 4. **Curso**\
      int idCurso;\
      QString curso;\
-     float duracao;\
+     float duracao;
 
 5. **Matricula**\
     (ID presente apenas no BD)\
