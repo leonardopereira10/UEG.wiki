@@ -21,7 +21,11 @@ _**Observação**_: Classes ficam no singular
     QDate ano;\
     int curso;
 
-3. **Matricula**\
+3. **Professor**\
+QString graduacao;\
+QString titulacao;
+
+4. **Matricula**\
     (ID presente apenas no BD)\
     int CodDisciplina;\
     int CodAluno;//Matricula do aluno no curso\
