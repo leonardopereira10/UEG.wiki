@@ -22,10 +22,16 @@ _**Observação**_: Classes ficam no singular
     int curso;
 
 3. **Professor**\
-QString graduacao;\
-QString titulacao;
+   QString graduacao;\
+   QString titulacao;
 
-4. **Matricula**\
+
+4. **Curso**\
+     int idCurso;\
+     QString curso;\
+     float duracao;\
+
+5. **Matricula**\
     (ID presente apenas no BD)\
     int CodDisciplina;\
     int CodAluno;//Matricula do aluno no curso\
