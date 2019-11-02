@@ -4,7 +4,7 @@
 # Definir o tipo de dado de cada atributo na classe.
 _**Regra:**_ Colocar na mesma ordem em que estão no banco de dados\
 _**Observação**_: Classes ficam no singular\
-_**Convenção**_: Todas as classes de persistência seguirão o seguinte padrão para nomes: persist<nome>
+_**Convenção**_: Todas as classes de persistência seguirão o seguinte padrão para nomes: persist[nome]
 
 1.  **Pessoa**\
     QString cpf;\
